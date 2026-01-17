@@ -4,7 +4,6 @@ import pandas as pd
 
 INPUT_DIR = "Results"
 PATTERNS = ["Dynamic_*.xlsx", "Exhaustive_*.xlsx", "Imputation_*.xlsx", "Hybrid_*.xlsx"]
-
 def extract_seed_from_filename(path: str):
     m = re.findall(r"(\d+)(?=\.xlsx$)", os.path.basename(path))
     return int(m[-1]) if m else np.nan

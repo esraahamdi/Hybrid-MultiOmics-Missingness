@@ -12,6 +12,7 @@ APPROACH_FILES = {
     "Exhaustive Available-Case": os.path.join(INPUT_DIR, "Exhaustive_*.xlsx"),
     "Imputation-Based":          os.path.join(INPUT_DIR, "Imputation_*.xlsx"),
     "Hybrid Approach":           os.path.join(INPUT_DIR, "Hybrid_*.xlsx"),
+    "Hybrid Approach_Avg": os.path.join(INPUT_DIR, "HybridKNN_*.xlsx"),
 }
 
 SCENARIOS = [
